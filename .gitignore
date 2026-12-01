@@ -1,0 +1,7 @@
+supabase/vapid.json
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+.env
+.env.*
